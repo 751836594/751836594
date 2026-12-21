@@ -6,6 +6,9 @@ Software engineer focused on **Go**, **TypeScript**, **Python**, **Cloud Native*
 - 🛡️ Particular interest in input validation, protocol parsers, SSRF/path-traversal hardening, and race-condition fixes.
 - 💡 *做自己爱的事*
 
+#### Featured Project
+- **[`gh-prloop`](https://github.com/751836594/gh-prloop)** — Zero-dependency Go `gh` CLI extension for closing the post-PR follow-up loop: bot-filtered PR triage (protecting `APPROVED_CI_FAIL`), CI root-cause flake diagnosis & smart SHA-bound snoozing, and token-efficient Markdown/JSON context packing for coding agents (`gh extension install 751836594/gh-prloop` · `brew install 751836594/tap/gh-prloop`).
+
 #### Selected Open-Source Contributions
 - **Cloud Native & Storage**: `seaweedfs/seaweedfs`, `oras-project/oras`, `supabase/storage`, `micro/go-micro`, `dagucloud/dagu`
 - **Security & Developer Tools**: `projectdiscovery/nuclei`, `projectdiscovery/katana`, `projectdiscovery/subfinder`, `wader/fq`, `johnkerl/miller`
