@@ -13,4 +13,4 @@ Software engineer focused on **Go**, **TypeScript**, **Python**, **Cloud Native*
 
 ---
 
-💬 Questions or collaboration? Feel free to start a [Discussion](https://github.com/751836594/751836594/discussions).
+💬 Questions or collaboration? Feel free to start a [Discussion](https://github.com/751836594/751836594/discussions) or explore my [repositories](https://github.com/751836594?tab=repositories).
