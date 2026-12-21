@@ -4,3 +4,8 @@ Software engineer focused on **Go**, **TypeScript**, **Python**, **Cloud Native*
 
 - 🔭 Actively contributing bug fixes, concurrency hardening, and security patches across open-source infrastructure and AI tooling projects.
 - 💡 *做自己爱的事*
+
+#### Selected Open-Source Contributions
+- **Cloud Native & Storage**: `seaweedfs/seaweedfs`, `oras-project/oras`, `supabase/storage`, `micro/go-micro`, `dagucloud/dagu`
+- **Security & Developer Tools**: `projectdiscovery/nuclei`, `projectdiscovery/katana`, `projectdiscovery/subfinder`, `wader/fq`, `johnkerl/miller`
+- **Web & Productivity**: `ant-design/ant-design`, `usememos/memos`, `gofiber/fiber`, `Wox-launcher/Wox`
