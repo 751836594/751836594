@@ -7,7 +7,7 @@ Software engineer focused on **Go**, **TypeScript**, **Python**, **Cloud Native*
 - 💡 *做自己爱的事*
 
 #### Featured Project
-- **[`gh-prloop`](https://github.com/751836594/gh-prloop)** — Zero-dependency Go `gh` CLI extension for closing the post-PR follow-up loop: bot-filtered PR triage (protecting `APPROVED_CI_FAIL`), CI root-cause flake diagnosis & smart SHA-bound snoozing, and token-efficient Markdown/JSON context packing for coding agents (`gh extension install 751836594/gh-prloop` · `brew install 751836594/tap/gh-prloop`).
+- **[`gh-prloop`](https://github.com/751836594/gh-prloop)** — Zero-dependency Go CLI & `gh` extension for closing the post-PR/MR follow-up loop across **GitHub & GitLab** (including self-managed instances): bot-filtered author & reviewer triage (protecting `APPROVED_CI_FAIL`), CI root-cause flake diagnosis & SHA-bound snoozing, and token-efficient Markdown/JSON context packing for coding agents (`gh extension install 751836594/gh-prloop` · `brew install 751836594/tap/gh-prloop`).
 
 #### Selected Open-Source Contributions
 - **Cloud Native & Storage**: `seaweedfs/seaweedfs`, `oras-project/oras`, `supabase/storage`, `micro/go-micro`, `dagucloud/dagu`
