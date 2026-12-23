@@ -1,9 +1,9 @@
 ### Hi, I'm Steven 👋
 
-Backend engineer focused on **Go**, **PHP**, **Cloud-Native Infrastructure**, and **Developer Tooling**.
+Backend engineer focused on **Go**, **PHP**, **AI Agent Infrastructure**, and **Developer Tooling**.
 
-- 🔧 Working on backend services, HTTP/RPC/OCI tooling, CLI reliability, and concurrency in Go.
-- 🌱 Currently focusing open-source time on the **CNCF & Go backend ecosystem** — especially [`oras-project/oras`](https://github.com/oras-project/oras) (code, reviews, and issue triage).
+- 🔧 Working on backend services, AI agent sandboxes/workflows, CLI reliability, and concurrency in Go.
+- 🌱 Currently focusing open-source time on the **AI Agent & Vibe Coding ecosystem** — contributing code, PR reviews, and issue triage to [`opensandbox-group/OpenSandbox`](https://github.com/opensandbox-group/OpenSandbox) and [`gastownhall/beads`](https://github.com/gastownhall/beads).
 - 💡 *做自己爱的事*
 
 #### Featured Project
@@ -15,4 +15,4 @@ Backend engineer focused on **Go**, **PHP**, **Cloud-Native Infrastructure**, an
 
 ---
 
-💬 Always happy to collaborate on Go & cloud-native tooling — feel free to explore my [repositories](https://github.com/junwen-lu?tab=repositories).
+💬 Always happy to collaborate on Go & AI developer tooling — feel free to explore my [repositories](https://github.com/junwen-lu?tab=repositories).
