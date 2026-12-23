@@ -7,7 +7,7 @@ Backend engineer focused on **Go**, **PHP**, **Cloud-Native Infrastructure**, an
 - 💡 *做自己爱的事*
 
 #### Featured Project
-- **[`gh-prloop`](https://github.com/751836594/gh-prloop)** — Zero-dependency Go CLI & `gh` extension for tracking post-PR/MR follow-ups across GitHub and GitLab: bot-filtered triage, CI failure/flake diagnosis, and concise context bundles.
+- **[`gh-prloop`](https://github.com/junwen-lu/gh-prloop)** — Zero-dependency Go CLI & `gh` extension for tracking post-PR/MR follow-ups across GitHub and GitLab: bot-filtered triage, CI failure/flake diagnosis, and concise context bundles.
 
 #### Selected Open-Source Contributions
 - **Cloud Native & Infrastructure**: [`oras-project/oras`](https://github.com/oras-project/oras), [`coredns/coredns`](https://github.com/coredns/coredns), [`prometheus-operator`](https://github.com/prometheus-operator/prometheus-operator), [`kubescape/kubescape`](https://github.com/kubescape/kubescape)
@@ -15,4 +15,4 @@ Backend engineer focused on **Go**, **PHP**, **Cloud-Native Infrastructure**, an
 
 ---
 
-💬 Always happy to collaborate on Go & cloud-native tooling — feel free to explore my [repositories](https://github.com/751836594?tab=repositories).
+💬 Always happy to collaborate on Go & cloud-native tooling — feel free to explore my [repositories](https://github.com/junwen-lu?tab=repositories).
