@@ -1,19 +1,18 @@
 ### Hi, I'm Steven 👋
 
-Software engineer focused on **Go**, **TypeScript**, **Python**, **Cloud Native**, and **Security**.
+Backend engineer focused on **Go**, **PHP**, **Cloud-Native Infrastructure**, and **Developer Tooling**.
 
-- 🔭 Actively contributing bug fixes, concurrency hardening, and security patches across open-source infrastructure and AI tooling projects.
-- 🛡️ Particular interest in input validation, protocol parsers, SSRF/path-traversal hardening, and race-condition fixes.
+- 🔧 Working on backend services, HTTP/RPC/OCI tooling, CLI reliability, and concurrency in Go.
+- 🌱 Currently focusing open-source time on the **CNCF & Go backend ecosystem** — especially [`oras-project/oras`](https://github.com/oras-project/oras) (code, reviews, and issue triage).
 - 💡 *做自己爱的事*
 
 #### Featured Project
-- **[`gh-prloop`](https://github.com/751836594/gh-prloop)** — Zero-dependency Go CLI & `gh` extension for closing the post-PR/MR follow-up loop across **GitHub & GitLab** (including self-managed instances): bot-filtered author & reviewer triage (`APPROVED_CI_FAIL` guard, `watch`, `--changes`), dual-platform CI root-cause flake diagnosis & SHA-bound `ack --ci`, `stats`/`doctor`, and token-efficient Markdown/JSON packing for coding agents (`gh extension install 751836594/gh-prloop` · `brew install 751836594/tap/gh-prloop`).
+- **[`gh-prloop`](https://github.com/751836594/gh-prloop)** — Zero-dependency Go CLI & `gh` extension for tracking post-PR/MR follow-ups across GitHub and GitLab: bot-filtered triage, CI failure/flake diagnosis, and concise context bundles.
 
 #### Selected Open-Source Contributions
-- **Cloud Native & Storage**: `seaweedfs/seaweedfs`, `oras-project/oras`, `supabase/storage`, `micro/go-micro`, `dagucloud/dagu`
-- **Security & Developer Tools**: `projectdiscovery/nuclei`, `projectdiscovery/katana`, `projectdiscovery/subfinder`, `wader/fq`, `johnkerl/miller`
-- **Web & Productivity**: `ant-design/ant-design`, `usememos/memos`, `gofiber/fiber`, `Wox-launcher/Wox`
+- **Cloud Native & Infrastructure**: [`oras-project/oras`](https://github.com/oras-project/oras), [`coredns/coredns`](https://github.com/coredns/coredns), [`prometheus-operator`](https://github.com/prometheus-operator/prometheus-operator), [`kubescape/kubescape`](https://github.com/kubescape/kubescape)
+- **Go Backend & Developer Tools**: [`dagucloud/dagu`](https://github.com/dagucloud/dagu), [`wader/fq`](https://github.com/wader/fq), [`johnkerl/miller`](https://github.com/johnkerl/miller), [`projectdiscovery/katana`](https://github.com/projectdiscovery/katana)
 
 ---
 
-💬 Questions or collaboration? Feel free to start a [Discussion](https://github.com/751836594/751836594/discussions) or explore my [repositories](https://github.com/751836594?tab=repositories).
+💬 Always happy to collaborate on Go & cloud-native tooling — feel free to explore my [repositories](https://github.com/751836594?tab=repositories).
